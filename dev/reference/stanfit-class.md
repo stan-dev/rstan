@@ -305,8 +305,8 @@ fit2 <- stan(fit = fit)
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 1e-06 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.01 seconds.
+#> Chain 1: Gradient evaluation took 3e-06 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.03 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -330,8 +330,8 @@ fit2 <- stan(fit = fit)
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 0 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0 seconds.
+#> Chain 2: Gradient evaluation took 1e-06 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.01 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -355,8 +355,8 @@ fit2 <- stan(fit = fit)
 #> 
 #> SAMPLING FOR MODEL 'anon_model' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 0 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0 seconds.
+#> Chain 3: Gradient evaluation took 1e-06 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.01 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -399,8 +399,8 @@ fit2 <- stan(fit = fit)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
 #> Chain 4:  Elapsed Time: 0.003 seconds (Warm-up)
-#> Chain 4:                0.002 seconds (Sampling)
-#> Chain 4:                0.005 seconds (Total)
+#> Chain 4:                0.003 seconds (Sampling)
+#> Chain 4:                0.006 seconds (Total)
 #> Chain 4: 
 print(fit2)
 #> Inference for Stan model: anon_model.
@@ -412,7 +412,7 @@ print(fit2)
 #> y[2]  1.01    0.02 1.00  0.03  0.30  0.71  1.38  3.82  2966    1
 #> lp__ -3.13    0.03 1.11 -5.94 -3.58 -2.81 -2.34 -2.03  1079    1
 #> 
-#> Samples were drawn using NUTS(diag_e) at Mon Nov 30 21:04:50 2026.
+#> Samples were drawn using NUTS(diag_e) at Tue Dec  1 20:39:15 2026.
 #> For each parameter, n_eff is a crude measure of effective sample size,
 #> and Rhat is the potential scale reduction factor on split chains (at 
 #> convergence, Rhat=1).
@@ -517,7 +517,7 @@ print(exfit)
 #> alpha    0.53    0.03 0.53   0.01   0.18   0.39   0.69   2.07   426 0.99
 #> lp__   -17.47    0.20 2.26 -23.33 -18.68 -17.21 -15.76 -14.29   124 1.02
 #> 
-#> Samples were drawn using NUTS(diag_e) at Mon Nov 30 20:57:01 2026.
+#> Samples were drawn using NUTS(diag_e) at Tue Dec 01 20:29:46 2026.
 #> For each parameter, n_eff is a crude measure of effective sample size,
 #> and Rhat is the potential scale reduction factor on split chains (at 
 #> convergence, Rhat=1).
