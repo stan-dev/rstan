@@ -96,7 +96,7 @@
                         <h4 data-toc-skip class="author">Stan
 Development Team</h4>
             
-            <h4 data-toc-skip class="date">2026-12-04</h4>
+            <h4 data-toc-skip class="date">2026-12-07</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/stan-dev/rstan/blob/develop/vignettes/stanfit-objects.Rmd" class="external-link"><code>vignettes/stanfit-objects.Rmd</code></a></small>
       <div class="d-none name"><code>stanfit-objects.Rmd</code></div>
@@ -115,7 +115,7 @@ model:</p>
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mc-stan.org/rstan/">rstan</a></span><span class="op">)</span></span>
 <span><span class="va">fit</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/stan_demo.html">stan_demo</a></span><span class="op">(</span><span class="st">"eight_schools"</span>, refresh <span class="op">=</span> <span class="fl">0</span><span class="op">)</span></span></code></pre></div>
 <pre><code>Trying to compile a simple C file</code></pre>
-<pre><code>Warning: There were 2 divergent transitions after warmup. See
+<pre><code>Warning: There were 3 divergent transitions after warmup. See
 https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
 to find out why this is a problem and how to eliminate them.</code></pre>
 <pre><code>Warning: Examine the pairs() plot to diagnose sampling problems</code></pre>
@@ -152,28 +152,28 @@ matrix, with each column corresponding to one of the eight
 components:</p>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">list_of_draws</span><span class="op">$</span><span class="va">mu</span><span class="op">)</span></span></code></pre></div>
-<pre><code>[1]  6.803688 18.797813 14.921268  8.115805  8.610047  8.347953</code></pre>
+<pre><code>[1]  7.365344  7.882742  7.992457 15.285454  9.550364 10.787986</code></pre>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">list_of_draws</span><span class="op">$</span><span class="va">tau</span><span class="op">)</span></span></code></pre></div>
-<pre><code>[1] 0.2784982 8.8754590 0.2824127 4.2320069 7.1922227 4.5074509</code></pre>
+<pre><code>[1]  9.2427766  1.2012764  7.4379695  0.6257492 11.2824597  5.3448477</code></pre>
 <div class="sourceCode" id="cb13"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">list_of_draws</span><span class="op">$</span><span class="va">theta</span><span class="op">)</span></span></code></pre></div>
 <pre><code>          
-iterations      [,1]      [,2]      [,3]      [,4]      [,5]      [,6]
-      [1,]  6.952096  6.943472  6.528042  6.934846  6.844753  6.871275
-      [2,] 14.014660 15.231572 10.702913 20.790946  4.815897 19.034372
-      [3,] 15.154398 15.365242 15.144703 15.364579 14.613567 15.207572
-      [4,] 10.722967  7.793154  7.128528  3.511368  1.982854 -1.011026
-      [5,]  3.298002  8.039675 14.572189 12.970073  9.836153  4.629030
-      [6,] 10.882316  6.583171 12.250103 10.470163  6.353657  8.142503
+iterations      [,1]      [,2]      [,3]      [,4]       [,5]      [,6]
+      [1,] 13.157870 13.298257 -2.289992  1.878298 -0.6546131  4.594901
+      [2,]  7.637142  9.079197  7.350742  7.556852  9.5562911  8.655750
+      [3,] 20.742676  9.816312  1.655685  5.112456  1.9583181  2.484844
+      [4,] 15.653684 15.894259 15.839971 15.435261 15.9245802 14.602123
+      [5,] 23.887730  9.914139 11.939444 30.885692  4.1746527 -3.309733
+      [6,] 13.016795 11.586470 14.481537 10.397163  9.9068062 13.933227
           
 iterations      [,7]      [,8]
-      [1,]  6.849246  6.953424
-      [2,] 16.024938 17.861339
-      [3,] 15.083187 15.102879
-      [4,]  4.710894 10.397039
-      [5,] 12.937909  5.541763
-      [6,] 15.591744  6.124221</code></pre>
+      [1,] 17.550043  8.276780
+      [2,]  6.212305  9.399288
+      [3,] 23.200951 23.255449
+      [4,] 15.267893 16.982927
+      [5,] 16.715488 11.537588
+      [6,] 16.790289  3.045058</code></pre>
 <p><br></p>
 </div>
 <div class="section level4">
@@ -230,12 +230,12 @@ if only a subset of the parameters is desired, for example:</p>
 <span><span class="fu"><a href="https://rdrr.io/r/utils/head.html" class="external-link">head</a></span><span class="op">(</span><span class="va">mu_and_theta1</span><span class="op">)</span></span></code></pre></div>
 <pre><code>          parameters
 iterations        mu  theta[1]
-      [1,]  8.131062 12.390647
-      [2,]  6.737244  6.665255
-      [3,]  3.571911  5.889686
-      [4,] 12.730690 14.184127
-      [5,]  5.641158  9.128763
-      [6,]  9.728532  8.057433</code></pre>
+      [1,]  7.649355 10.941466
+      [2,]  8.600527  2.572230
+      [3,]  9.060483 12.034821
+      [4,]  3.410810  4.282737
+      [5,] 12.473093 12.145019
+      [6,]  1.495241  1.727657</code></pre>
 <p><br></p>
 </div>
 </div>
@@ -264,45 +264,45 @@ Carlo standard error (<code>se_mean</code>), the effective sample size
 <div class="sourceCode" id="cb27"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">fit_summary</span><span class="op">$</span><span class="va">summary</span><span class="op">)</span></span></code></pre></div>
 <pre><code>                  mean    se_mean        sd        2.5%         25%
-mu         8.065056952 0.11178768 5.0959280  -1.7659388   4.7136998
-tau        6.661004311 0.17565043 5.6786017   0.2508909   2.5358807
-eta[1]     0.398848839 0.01568783 0.9299691  -1.4683919  -0.2000774
-eta[2]    -0.009003272 0.01518145 0.8689278  -1.7311259  -0.5764054
-eta[3]    -0.204610425 0.01377734 0.9303807  -1.9952128  -0.8313132
-eta[4]    -0.030810503 0.01351348 0.8980300  -1.7898506  -0.6482907
-eta[5]    -0.372222600 0.01624670 0.8735441  -2.0663086  -0.9292707
-eta[6]    -0.242308519 0.01401813 0.8903689  -1.9415121  -0.8324735
-eta[7]     0.338707139 0.01483374 0.8900252  -1.4786836  -0.2394864
-eta[8]     0.046451882 0.01432622 0.9647513  -1.8591361  -0.5882879
-theta[1]  11.618253016 0.18128230 8.5610044  -2.2303289   6.1177681
-theta[2]   7.848480954 0.09770967 6.3250393  -4.8414097   3.9999836
-theta[3]   6.097747710 0.13467292 7.8609953 -11.7070513   1.9275837
-theta[4]   7.519868683 0.17504005 6.8598769  -5.9574799   3.3818802
-theta[5]   5.045244407 0.13733539 6.3362539  -8.5661291   1.2262338
-theta[6]   6.010320596 0.11813458 6.8401198  -9.4506485   2.1056825
-theta[7]  10.768271055 0.11334758 6.7777191  -0.8663478   6.1667709
-theta[8]   8.390164917 0.13708187 8.0275767  -7.8679573   3.6793160
-lp__     -39.580160912 0.07599636 2.6621323 -45.6441363 -41.1754482
-                  50%         75%      97.5%    n_eff      Rhat
-mu         7.85789418  11.3323203  19.068724 2078.063 1.0011083
-tau        5.33314162   9.2189657  21.062401 1045.164 1.0049045
-eta[1]     0.41473553   1.0147012   2.200372 3514.075 0.9997701
-eta[2]    -0.01751924   0.5601695   1.747928 3275.975 1.0001652
-eta[3]    -0.21159681   0.4242515   1.597250 4560.270 0.9999808
-eta[4]    -0.03594472   0.5828865   1.744649 4416.184 1.0003755
-eta[5]    -0.39806140   0.1805950   1.369440 2890.943 1.0014219
-eta[6]    -0.27255740   0.3337835   1.512549 4034.221 0.9999748
-eta[7]     0.35192654   0.9237267   2.089386 3600.005 0.9994109
-eta[8]     0.05999758   0.6941355   1.924542 4534.900 0.9994169
-theta[1]  10.41177233  15.8675550  32.546850 2230.173 1.0022281
-theta[2]   7.83252313  11.7355360  20.268807 4190.360 0.9998955
-theta[3]   6.63534430  10.9284052  20.295178 3407.176 1.0022850
-theta[4]   7.67270397  11.7352723  20.483821 1535.882 1.0026176
-theta[5]   5.47982886   9.2374763  16.379214 2128.630 1.0009484
-theta[6]   6.44389725  10.6123435  18.271347 3352.535 1.0026729
-theta[7]  10.30617582  14.6007699  26.608410 3575.548 1.0000497
-theta[8]   8.17248840  13.0347634  25.349553 3429.327 1.0002239
-lp__     -39.29970561 -37.7013595 -35.188197 1227.082 1.0018561</code></pre>
+mu         8.040609913 0.13251170 5.1919019  -1.7856555   4.7031820
+tau        6.619215244 0.16698906 5.5787442   0.2277050   2.5228994
+eta[1]     0.372829924 0.01500373 0.9403954  -1.4877325  -0.2662567
+eta[2]     0.001750894 0.01391059 0.8663571  -1.7253843  -0.5514253
+eta[3]    -0.167176346 0.01423702 0.9395560  -1.9253787  -0.8018752
+eta[4]    -0.019424983 0.01363347 0.8788267  -1.7769052  -0.5990127
+eta[5]    -0.354929436 0.01466477 0.8634942  -1.9883189  -0.9161769
+eta[6]    -0.214738124 0.01343848 0.9035024  -1.9067809  -0.8305141
+eta[7]     0.349788650 0.01495532 0.8929296  -1.4080672  -0.2418867
+eta[8]     0.067080895 0.01449335 0.9379575  -1.7792466  -0.5532042
+theta[1]  11.321662128 0.16451310 8.3998953  -2.2593005   5.7693928
+theta[2]   8.017425533 0.09052861 6.0115846  -3.6898467   4.1845208
+theta[3]   6.364211092 0.13621191 7.9382516 -10.9475358   2.1636160
+theta[4]   7.781492759 0.09817551 6.5298204  -5.7724854   3.8212042
+theta[5]   5.168645776 0.09721284 6.2139292  -8.1413395   1.3565530
+theta[6]   6.153377162 0.10485854 6.8018783  -8.1904033   2.0818381
+theta[7]  10.809885121 0.11749921 6.8719652  -0.7775973   6.1301684
+theta[8]   8.532717406 0.15270721 8.0584031  -7.1051041   3.8476025
+lp__     -39.528876808 0.06734665 2.5571846 -45.1765160 -41.0901593
+                   50%         75%      97.5%    n_eff      Rhat
+mu         7.917032829  11.2695738  19.084257 1535.128 1.0055750
+tau        5.354260021   9.0893308  21.487524 1116.084 1.0019286
+eta[1]     0.377699722   1.0083223   2.162098 3928.459 1.0008347
+eta[2]     0.012361782   0.5673589   1.656627 3878.849 1.0021397
+eta[3]    -0.175964977   0.4583155   1.747389 4355.190 1.0003377
+eta[4]    -0.009863014   0.5738570   1.729928 4155.217 0.9998684
+eta[5]    -0.380279653   0.1760327   1.454282 3467.114 1.0016293
+eta[6]    -0.240183051   0.3881236   1.595100 4520.206 0.9998299
+eta[7]     0.356149179   0.9487297   2.077104 3564.863 0.9994603
+eta[8]     0.071759201   0.6845281   1.890165 4188.215 0.9995208
+theta[1]  10.092266267  15.7082893  31.355359 2607.034 1.0011183
+theta[2]   7.919281795  11.7660533  20.461282 4409.672 1.0006016
+theta[3]   6.758097277  11.0206543  22.178737 3396.406 0.9995865
+theta[4]   7.792540835  11.8534247  20.951148 4423.807 1.0006944
+theta[5]   5.569014100   9.4468166  16.057824 4085.877 1.0002595
+theta[6]   6.418907633  10.4463035  19.362006 4207.752 0.9994996
+theta[7]  10.226649659  14.7545695  25.846192 3420.519 1.0004209
+theta[8]   8.111047260  12.6948323  25.543879 2784.703 1.0013141
+lp__     -39.307641547 -37.7236978 -35.166266 1441.757 1.0000995</code></pre>
 <p>If, for example, we wanted the only quantiles included to be 10% and
 90%, and for only the parameters included to be <code>mu</code> and
 <code>tau</code>, we would specify that like this:</p>
@@ -310,16 +310,16 @@ lp__     -39.29970561 -37.7013595 -35.188197 1227.082 1.0018561</code></pre>
 <code class="sourceCode R"><span><span class="va">mu_tau_summary</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/summary.html" class="external-link">summary</a></span><span class="op">(</span><span class="va">fit</span>, pars <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"mu"</span>, <span class="st">"tau"</span><span class="op">)</span>, probs <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">0.1</span>, <span class="fl">0.9</span><span class="op">)</span><span class="op">)</span><span class="op">$</span><span class="va">summary</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">mu_tau_summary</span><span class="op">)</span></span></code></pre></div>
 <pre><code>        mean   se_mean       sd       10%      90%    n_eff     Rhat
-mu  8.065057 0.1117877 5.095928 1.9157182 14.44746 2078.063 1.001108
-tau 6.661004 0.1756504 5.678602 0.9572312 13.75330 1045.164 1.004905</code></pre>
+mu  8.040610 0.1325117 5.191902 1.6422326 14.41659 1535.128 1.005575
+tau 6.619215 0.1669891 5.578744 0.9845606 13.50734 1116.084 1.001929</code></pre>
 <p>Since <code>mu_tau_summary</code> is a matrix we can pull out columns
 using their names:</p>
 <div class="sourceCode" id="cb31"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">mu_tau_80pct</span> <span class="op">&lt;-</span> <span class="va">mu_tau_summary</span><span class="op">[</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"10%"</span>, <span class="st">"90%"</span><span class="op">)</span><span class="op">]</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">mu_tau_80pct</span><span class="op">)</span></span></code></pre></div>
 <pre><code>          10%      90%
-mu  1.9157182 14.44746
-tau 0.9572312 13.75330</code></pre>
+mu  1.6422326 14.41659
+tau 0.9845606 13.50734</code></pre>
 <p><br></p>
 </div>
 <div class="section level2">
@@ -349,11 +349,11 @@ same function to each component of <code>sampler_params</code>:</p>
 <div class="sourceCode" id="cb35"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">mean_accept_stat_by_chain</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">sapply</a></span><span class="op">(</span><span class="va">sampler_params</span>, <span class="kw">function</span><span class="op">(</span><span class="va">x</span><span class="op">)</span> <span class="fu"><a href="https://rdrr.io/r/base/mean.html" class="external-link">mean</a></span><span class="op">(</span><span class="va">x</span><span class="op">[</span>, <span class="st">"accept_stat__"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">mean_accept_stat_by_chain</span><span class="op">)</span></span></code></pre></div>
-<pre><code>[1] 0.8420072 0.9405478 0.7536999 0.9326877</code></pre>
+<pre><code>[1] 0.8331724 0.9080202 0.8364056 0.9098125</code></pre>
 <div class="sourceCode" id="cb37"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">max_treedepth_by_chain</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/lapply.html" class="external-link">sapply</a></span><span class="op">(</span><span class="va">sampler_params</span>, <span class="kw">function</span><span class="op">(</span><span class="va">x</span><span class="op">)</span> <span class="fu"><a href="https://rdrr.io/r/base/Extremes.html" class="external-link">max</a></span><span class="op">(</span><span class="va">x</span><span class="op">[</span>, <span class="st">"treedepth__"</span><span class="op">]</span><span class="op">)</span><span class="op">)</span></span>
 <span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="va">max_treedepth_by_chain</span><span class="op">)</span></span></code></pre></div>
-<pre><code>[1] 4 5 4 4</code></pre>
+<pre><code>[1] 5 4 4 4</code></pre>
 <p><br></p>
 </div>
 <div class="section level2">
@@ -437,10 +437,10 @@ warmup and sampling times for each chain:</p>
 <div class="sourceCode" id="cb48"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/print.html" class="external-link">print</a></span><span class="op">(</span><span class="fu"><a href="../reference/stanfit-class.html">get_elapsed_time</a></span><span class="op">(</span><span class="va">fit</span><span class="op">)</span><span class="op">)</span></span></code></pre></div>
 <pre><code>        warmup sample
-chain:1  0.017  0.014
-chain:2  0.017  0.020
-chain:3  0.021  0.011
-chain:4  0.018  0.020</code></pre>
+chain:1  0.018  0.014
+chain:2  0.018  0.018
+chain:3  0.019  0.016
+chain:4  0.021  0.020</code></pre>
 </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside>
