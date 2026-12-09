@@ -312,7 +312,7 @@ print(fit1, pars=c("theta", "mu", "tau", "lp__"), probs=c(.1,.5,.9))
     tau        6.62    0.17 5.58   0.98   5.35  13.51  1116 1.00
     lp__     -39.53    0.07 2.56 -42.92 -39.31 -36.52  1442 1.00
 
-    Samples were drawn using NUTS(diag_e) at Wed Dec  9 19:49:35 2026.
+    Samples were drawn using NUTS(diag_e) at Wed Dec  9 20:20:59 2026.
     For each parameter, n_eff is a crude measure of effective sample size,
     and Rhat is the potential scale reduction factor on split chains (at 
     convergence, Rhat=1).
@@ -457,7 +457,7 @@ print(fit1, pars = c("mu", "tau"))
     mu  8.04    0.13 5.19 -1.79 4.70 7.92 11.27 19.08  1535 1.01
     tau 6.62    0.17 5.58  0.23 2.52 5.35  9.09 21.49  1116 1.00
 
-    Samples were drawn using NUTS(diag_e) at Wed Dec  9 19:49:35 2026.
+    Samples were drawn using NUTS(diag_e) at Wed Dec  9 20:20:59 2026.
     For each parameter, n_eff is a crude measure of effective sample size,
     and Rhat is the potential scale reduction factor on split chains (at 
     convergence, Rhat=1).
