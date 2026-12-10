@@ -166,8 +166,12 @@ cxxfunctionplus <- function(sig = character(), body = character(),
     tf <- tempfile(fileext = ".warn")
     zz <- file(tf, open = "wt")
     sink(zz, type = "output")
-    on.exit(close(zz), add = TRUE)
-    on.exit(sink(type = "output"), add = TRUE)
+    # remove the sink before closing its connection; in the other order,
+    # sink() fails with "invalid connection" and hides a compile error
+    on.exit({
+      sink(type = "output")
+      close(zz)
+    }, add = TRUE)
   }
   fx <- pkgbuild::with_build_tools(
     cxxfunction(sig = sig, body = body, plugin = plugin, includes = includes,
