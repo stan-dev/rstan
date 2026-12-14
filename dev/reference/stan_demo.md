@@ -68,8 +68,8 @@ Reference Manual*. <https://mc-stan.org/>.
 #> 
 #> SAMPLING FOR MODEL 'dogs' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 0.000193 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 1.93 seconds.
+#> Chain 1: Gradient evaluation took 0.00013 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 1.3 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -86,15 +86,15 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 1.727 seconds (Warm-up)
-#> Chain 1:                1.792 seconds (Sampling)
-#> Chain 1:                3.519 seconds (Total)
+#> Chain 1:  Elapsed Time: 1.117 seconds (Warm-up)
+#> Chain 1:                1.16 seconds (Sampling)
+#> Chain 1:                2.277 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'dogs' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 0.000161 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 1.61 seconds.
+#> Chain 2: Gradient evaluation took 0.00014 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 1.4 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -111,15 +111,15 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 1.785 seconds (Warm-up)
-#> Chain 2:                1.832 seconds (Sampling)
-#> Chain 2:                3.617 seconds (Total)
+#> Chain 2:  Elapsed Time: 1.151 seconds (Warm-up)
+#> Chain 2:                1.169 seconds (Sampling)
+#> Chain 2:                2.32 seconds (Total)
 #> Chain 2: 
 #> 
 #> SAMPLING FOR MODEL 'dogs' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 0.000163 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 1.63 seconds.
+#> Chain 3: Gradient evaluation took 0.000112 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 1.12 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -136,15 +136,15 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 3: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 3: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 3: 
-#> Chain 3:  Elapsed Time: 1.8 seconds (Warm-up)
-#> Chain 3:                1.78 seconds (Sampling)
-#> Chain 3:                3.58 seconds (Total)
+#> Chain 3:  Elapsed Time: 1.167 seconds (Warm-up)
+#> Chain 3:                1.15 seconds (Sampling)
+#> Chain 3:                2.317 seconds (Total)
 #> Chain 3: 
 #> 
 #> SAMPLING FOR MODEL 'dogs' NOW (CHAIN 4).
 #> Chain 4: 
-#> Chain 4: Gradient evaluation took 0.000161 seconds
-#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 1.61 seconds.
+#> Chain 4: Gradient evaluation took 0.000115 seconds
+#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 1.15 seconds.
 #> Chain 4: Adjust your expectations accordingly!
 #> Chain 4: 
 #> Chain 4: 
@@ -161,9 +161,9 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 4: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
-#> Chain 4:  Elapsed Time: 1.713 seconds (Warm-up)
-#> Chain 4:                1.671 seconds (Sampling)
-#> Chain 4:                3.384 seconds (Total)
+#> Chain 4:  Elapsed Time: 1.11 seconds (Warm-up)
+#> Chain 4:                1.086 seconds (Sampling)
+#> Chain 4:                2.196 seconds (Total)
 #> Chain 4: 
      fit1 <- stan_demo(1) # run model_names[1]
 #> 
@@ -183,8 +183,8 @@ Reference Manual*. <https://mc-stan.org/>.
 #> 
 #> SAMPLING FOR MODEL 'ideo_interactions' NOW (CHAIN 1).
 #> Chain 1: 
-#> Chain 1: Gradient evaluation took 1e-05 seconds
-#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.1 seconds.
+#> Chain 1: Gradient evaluation took 9e-06 seconds
+#> Chain 1: 1000 transitions using 10 leapfrog steps per transition would take 0.09 seconds.
 #> Chain 1: Adjust your expectations accordingly!
 #> Chain 1: 
 #> Chain 1: 
@@ -201,15 +201,15 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 1: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 1: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 1: 
-#> Chain 1:  Elapsed Time: 0.075 seconds (Warm-up)
-#> Chain 1:                0.08 seconds (Sampling)
-#> Chain 1:                0.155 seconds (Total)
+#> Chain 1:  Elapsed Time: 0.063 seconds (Warm-up)
+#> Chain 1:                0.067 seconds (Sampling)
+#> Chain 1:                0.13 seconds (Total)
 #> Chain 1: 
 #> 
 #> SAMPLING FOR MODEL 'ideo_interactions' NOW (CHAIN 2).
 #> Chain 2: 
-#> Chain 2: Gradient evaluation took 3e-06 seconds
-#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.03 seconds.
+#> Chain 2: Gradient evaluation took 5e-06 seconds
+#> Chain 2: 1000 transitions using 10 leapfrog steps per transition would take 0.05 seconds.
 #> Chain 2: Adjust your expectations accordingly!
 #> Chain 2: 
 #> Chain 2: 
@@ -226,15 +226,15 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 2: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 2: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 2: 
-#> Chain 2:  Elapsed Time: 0.072 seconds (Warm-up)
-#> Chain 2:                0.079 seconds (Sampling)
-#> Chain 2:                0.151 seconds (Total)
+#> Chain 2:  Elapsed Time: 0.06 seconds (Warm-up)
+#> Chain 2:                0.067 seconds (Sampling)
+#> Chain 2:                0.127 seconds (Total)
 #> Chain 2: 
 #> 
 #> SAMPLING FOR MODEL 'ideo_interactions' NOW (CHAIN 3).
 #> Chain 3: 
-#> Chain 3: Gradient evaluation took 3e-06 seconds
-#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.03 seconds.
+#> Chain 3: Gradient evaluation took 4e-06 seconds
+#> Chain 3: 1000 transitions using 10 leapfrog steps per transition would take 0.04 seconds.
 #> Chain 3: Adjust your expectations accordingly!
 #> Chain 3: 
 #> Chain 3: 
@@ -251,15 +251,15 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 3: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 3: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 3: 
-#> Chain 3:  Elapsed Time: 0.072 seconds (Warm-up)
-#> Chain 3:                0.067 seconds (Sampling)
-#> Chain 3:                0.139 seconds (Total)
+#> Chain 3:  Elapsed Time: 0.059 seconds (Warm-up)
+#> Chain 3:                0.056 seconds (Sampling)
+#> Chain 3:                0.115 seconds (Total)
 #> Chain 3: 
 #> 
 #> SAMPLING FOR MODEL 'ideo_interactions' NOW (CHAIN 4).
 #> Chain 4: 
-#> Chain 4: Gradient evaluation took 3e-06 seconds
-#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.03 seconds.
+#> Chain 4: Gradient evaluation took 4e-06 seconds
+#> Chain 4: 1000 transitions using 10 leapfrog steps per transition would take 0.04 seconds.
 #> Chain 4: Adjust your expectations accordingly!
 #> Chain 4: 
 #> Chain 4: 
@@ -276,9 +276,9 @@ Reference Manual*. <https://mc-stan.org/>.
 #> Chain 4: Iteration: 1800 / 2000 [ 90%]  (Sampling)
 #> Chain 4: Iteration: 2000 / 2000 [100%]  (Sampling)
 #> Chain 4: 
-#> Chain 4:  Elapsed Time: 0.069 seconds (Warm-up)
-#> Chain 4:                0.078 seconds (Sampling)
-#> Chain 4:                0.147 seconds (Total)
+#> Chain 4:  Elapsed Time: 0.057 seconds (Warm-up)
+#> Chain 4:                0.065 seconds (Sampling)
+#> Chain 4:                0.122 seconds (Total)
 #> Chain 4: 
   # }
 ```
