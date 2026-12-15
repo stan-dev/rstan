@@ -432,6 +432,6 @@ print(get_elapsed_time(fit))
 
             warmup sample
     chain:1  0.013  0.010
-    chain:2  0.014  0.014
-    chain:3  0.015  0.012
-    chain:4  0.017  0.016
+    chain:2  0.014  0.013
+    chain:3  0.014  0.012
+    chain:4  0.016  0.015
